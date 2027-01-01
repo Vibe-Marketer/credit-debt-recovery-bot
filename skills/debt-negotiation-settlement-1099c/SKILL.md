@@ -44,6 +44,15 @@ description: "Use when evaluating or negotiating a debt settlement, checking pay
 - **Insolvency Exclusion (IRC § 108(a)(1)(B)):** You can exclude canceled debt from taxable income to the extent you were **insolvent immediately before** the cancellation—meaning your **total liabilities exceeded the fair market value (FMV) of your total assets** (including retirement accounts and exempt assets, per IRS Pub. 4681).
 - **How to claim it:** File **IRS Form 982** with your federal return, check **Line 1b** (Discharge of indebtedness to the extent insolvent), enter the excluded amount on **Line 2** (smaller of canceled debt or insolvency amount), and keep the completed **IRS Pub. 4681 Insolvency Worksheet** in your tax records (verified Dec 2026, https://www.irs.gov/publications/p4681). See `references/form-982-insolvency-worksheet.md`.
 
+## Additional Templates
+
+Before drafting any of these, check the notes at the top of the template, including when not to use it and any statute-of-limitations warning. State only true facts.
+
+- [templates/goodwill-request.md](templates/goodwill-request.md) — Voluntary goodwill request to a creditor.
+- [templates/settlement-pay-for-delete-offer.md](templates/settlement-pay-for-delete-offer.md) — Conditional settlement or pay-for-delete offer.
+- [templates/settlement-release.md](templates/settlement-release.md) — Proposed settlement and release to attach to the offer.
+- [templates/hardship-loss-mitigation-request.md](templates/hardship-loss-mitigation-request.md) — Hardship request or mortgage loss-mitigation request.
+
 ## References & Attribution
 - `references/settlement-agreement-checklist.md` — Mandatory written terms before paying a cent.
 - `references/form-982-insolvency-worksheet.md` — Insolvency worksheet and Form 982 filing checklist.

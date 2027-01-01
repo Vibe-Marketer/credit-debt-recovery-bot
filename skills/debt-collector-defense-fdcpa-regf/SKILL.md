@@ -43,6 +43,14 @@ description: "Use when contacted by a third-party debt collector or debt buyer, 
 - **FDCPA Damages (15 U.S.C. § 1692k):** Actual damages + **statutory damages up to $1,000 per action** + court costs and **reasonable attorney's fees** (1-year statute of limitations from the date of violation under § 1692k(d)!).
 - **When to call a consumer attorney:** Any clear FDCPA violation (7-in-7 breach, post-cease contact, threat to sue on time-barred debt, false credit reporting after dispute, workplace or third-party disclosure). Do not wait past the 1-year FDCPA filing deadline.
 
+## Additional Templates
+
+Before drafting any of these, check the notes at the top of the template, including when not to use it and any statute-of-limitations warning. State only true facts.
+
+- [templates/identity-theft-collector-or-furnisher.md](templates/identity-theft-collector-or-furnisher.md) — Notice to a collector or furnisher about genuine identity theft.
+- [templates/medical-debt-validation-reporting.md](templates/medical-debt-validation-reporting.md) — Medical debt validation and credit-reporting letter.
+- [templates/time-barred-debt-notice.md](templates/time-barred-debt-notice.md) — Notice that a debt is past the statute of limitations.
+
 ## References & Attribution
 - `references/letter-templates.md` — Validation, writing-only, cease-communication, and time-barred debt templates (adapted from CFPB public-domain letters and `errata`).
 - `references/violation-log-schema.md` — Structured FDCPA/Reg F violation log and attorney handoff packet.

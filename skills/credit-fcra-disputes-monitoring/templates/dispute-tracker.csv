@@ -1,0 +1,2 @@
+"Bureau/recipient","Account (last 4)","Specific error","Evidence sent","Date sent","Delivery method and tracking","Delivery date","Response deadline","Result","Follow-up action"
+"{{BUREAU_OR_RECIPIENT}}","{{ACCOUNT_LAST_FOUR}}","{{SPECIFIC_ERROR}}","{{EVIDENCE_SENT}}","{{DATE_SENT}}","{{DELIVERY_METHOD_AND_TRACKING}}","{{DELIVERY_DATE}}","{{RESPONSE_DEADLINE}}","{{RESULT}}","{{FOLLOW_UP_ACTION}}"

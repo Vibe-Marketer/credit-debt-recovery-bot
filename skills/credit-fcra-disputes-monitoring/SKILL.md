@@ -51,9 +51,24 @@ Use `references/letter-templates.md` for exact letter drafts. Always send formal
 - **Document harm contemporaneously:** Save every adverse action notice (credit denial, higher APR quote, insurance rate hike, apartment/business screening denial), time spent, certified mail receipts, and emotional/business impact notes.
 - **When to refer to a consumer attorney:** Anytime a CRA and furnisher verify a provably false item after a documented Round 1 § 611 dispute, reinsert a deleted item illegally, or report a mixed file / identity theft after proper notice.
 
+## Additional Templates
+
+Before drafting any of these, check the notes at the top of the template, including when not to use it and any statute-of-limitations warning. State only true facts.
+
+- [templates/identity-theft-block-bureau.md](templates/identity-theft-block-bureau.md) — Block request for genuine identity theft (FCRA § 605B).
+- [templates/frivolous-dispute-response.md](templates/frivolous-dispute-response.md) — Supplemented dispute after a frivolous or irrelevant determination.
+- [templates/bankruptcy-discharge-correction.md](templates/bankruptcy-discharge-correction.md) — Correction of a debt discharged in bankruptcy.
+- [templates/unauthorized-inquiry-personal-info-correction.md](templates/unauthorized-inquiry-personal-info-correction.md) — Unauthorized inquiry or inaccurate personal information.
+- [templates/security-freeze-fraud-alert.md](templates/security-freeze-fraud-alert.md) — Free security freeze and fraud alert.
+- [templates/dispute-tracker.md](templates/dispute-tracker.md) — Private dispute tracker.
+- [templates/dispute-tracker.csv](templates/dispute-tracker.csv) — Dispute tracker for spreadsheets; read the notes in the Markdown version first.
+
+See [references/myths-we-dont-use.md](references/myths-we-dont-use.md) for common credit-repair myths and tactics this bot does not use.
+
 ## References & Attribution
 - `references/metro2-codes.md` — Distilled Metro 2 field codes (adapted from `moov-io/metro2`, Apache-2.0).
 - `references/error-taxonomy-and-diffing.md` — Report parsing, diffing, and finding rules (adapted from `errata` and `claude-legal`, MIT).
 - `references/letter-templates.md` — Evidence-backed FCRA dispute, MOV, reinsertion, and specialty CRA letters (adapted from CFPB public-domain letters and `errata`).
 - `references/licenses/` — Original MIT and Apache-2.0 license files.
 - `templates/` — Fill-in letter templates with `{{PLACEHOLDERS}}`: `fcra-611-dispute.md`, `fcra-623-furnisher-dispute.md`, `method-of-verification-request.md`, `reinsertion-notice-demand.md`.
+- `references/myths-we-dont-use.md` — Credit myths and tactics this bot does not use.
