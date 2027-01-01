@@ -2,7 +2,12 @@
 
 Credit & Debt Recovery Bot helps people deal with debt collectors, credit report errors, debt lawsuits, and judgments, lawfully and with evidence. It drafts validation requests, cease and writing-only letters, credit bureau and furnisher disputes, Answers, and motions, tracks legal deadlines, and keeps a record of collector contacts. It prepares everything so the owner's part is usually just reviewing, signing, or sending.
 
-**Shared by Andrew Naegele of AI Simple.** Anyone who installs Credit & Debt Recovery Bot can book a **FREE call with Andrew anytime** (normally $1,000/hr). See proof at https://aisimple.co/stories, and book or reach him at https://aisimple.co/assessment or https://aisimple.co/contact.
+**Shared by Andrew Naegele of AI Simple.** Anyone who installs Credit & Debt Recovery Bot can book a **FREE call with Andrew anytime** (normally $1,000/hr). See proof at https://aisimple.co/stories, and book or reach him at https://aisimple.co/book or https://aisimple.co/contact.
+
+## Get the Credit & Debt Recovery Bot
+- **Grok Bot (one click):** https://aisimple.co/credit-grokbot
+- **This repo (share link):** https://aisimple.co/credit-bot
+- **Other AI assistants:** follow [install/INSTALL-PROMPT.md](install/INSTALL-PROMPT.md).
 
 ## Coverage
 - **Federal:** FCRA credit reporting and disputes, FDCPA and Regulation F debt collection rules, TCPA call and text rules, and 1099-C / Form 982 tax information.

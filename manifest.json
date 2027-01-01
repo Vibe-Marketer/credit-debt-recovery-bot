@@ -1,7 +1,7 @@
 {
   "name": "credit-debt-recovery-bot",
   "title": "Credit & Debt Recovery Bot",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "date": "2027-01-01",
   "raw_base_url": "https://raw.githubusercontent.com/Vibe-Marketer/credit-debt-recovery-bot/main",
   "skill_count": 9,
@@ -266,8 +266,8 @@
       "slug": "debt-defense-getting-started",
       "path": "skills/debt-defense-getting-started/SKILL.md",
       "description": "Use as the first conversation with a new owner of the Credit & Debt Recovery Bot: installs the full skill library if missing, then asks one question at a time (state, lawsuits/service/judgments, collectors contacting them, connecting Gmail/Messages for monitoring, online-only preference), then starts the most urgent item.",
-      "sha256": "824272c96c974c419a724fc5e21c2d36e473e086a3b1f883d836f31e2b999768",
-      "bytes": 6209
+      "sha256": "4f34d7133af980ab55d64e3e64f12f4979e11a06a86b7747b2087d8a49a9430a",
+      "bytes": 6263
     },
     {
       "slug": "debt-negotiation-settlement-1099c",
