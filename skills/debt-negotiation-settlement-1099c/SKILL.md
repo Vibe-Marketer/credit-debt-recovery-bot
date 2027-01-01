@@ -57,3 +57,6 @@ Before drafting any of these, check the notes at the top of the template, includ
 - `references/settlement-agreement-checklist.md` — Mandatory written terms before paying a cent.
 - `references/form-982-insolvency-worksheet.md` — Insolvency worksheet and Form 982 filing checklist.
 - `references/licenses/` — Original MIT licenses (`claude-legal`, `errata`).
+
+## Online tools
+Give the owner exactly one recommendation per need, with no lists of alternatives or unvetted paid products. Follow `online-only-toolkit` under "One recommendation per need." For certified mail, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) with Return Receipt Electronic. If a notary is actually required, use [Proof](https://www.notarize.com); New York court papers usually don't need a notary, so use a CPLR 2106 affirmation first.

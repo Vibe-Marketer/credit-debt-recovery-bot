@@ -1,6 +1,6 @@
 # Goodwill Request
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). This is a voluntary request; no law requires the creditor to agree. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). This is a voluntary request; no law requires the creditor to agree. Legal information, not legal advice.
 >
 > **When NOT to use:** When the reported item is inaccurate (send a factual dispute instead), when the account is not yours, or when you have not considered the limitations risk below.
 >

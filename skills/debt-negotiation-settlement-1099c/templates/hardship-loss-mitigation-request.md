@@ -1,6 +1,6 @@
 # Hardship or Mortgage Loss-Mitigation Request
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). For many mortgage servicers, 12 C.F.R. § 1024.41. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). For many mortgage servicers, 12 C.F.R. § 1024.41. Legal information, not legal advice.
 >
 > **When NOT to use:** When you dispute owning the debt, when the debt was discharged in bankruptcy, or when the account is with a debt collector and should first be validated. Do not pay an upfront fee to a company promising to modify a loan. This request does not itself stop foreclosure, repossession, or a lawsuit.
 >

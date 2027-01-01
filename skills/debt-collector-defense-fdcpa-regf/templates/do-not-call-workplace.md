@@ -1,6 +1,6 @@
 # Do Not Call My Workplace
 
-> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (online options: `online-only-toolkit`) and keep copies. 15 U.S.C. § 1692c(a)(3); 12 C.F.R. § 1006.6(b)(3). Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`) and keep copies. 15 U.S.C. § 1692c(a)(3); 12 C.F.R. § 1006.6(b)(3). Legal information, not legal advice.
 
 {{SENDER_NAME}}
 {{SENDER_ADDRESS}}

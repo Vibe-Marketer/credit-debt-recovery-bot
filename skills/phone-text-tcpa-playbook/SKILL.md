@@ -41,3 +41,6 @@ description: "Use when handling live debt-collector phone calls, voicemails, SMS
 - `references/scripts-and-auto-replies.md` — Word-for-word scripts, safe auto-replies, and two-party consent state checklist.
 - `references/call-text-log-schema.md` — Call/text/voicemail/iMessage logging schema.
 - `references/licenses/` — Original MIT license (`claude-legal`).
+
+## Online tools
+Give the owner exactly one recommendation per need, with no lists of alternatives or unvetted paid products. Follow `online-only-toolkit` under "One recommendation per need." For certified mail, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) with Return Receipt Electronic. If a notary is actually required, use [Proof](https://www.notarize.com); New York court papers usually don't need a notary, so use a CPLR 2106 affirmation first.

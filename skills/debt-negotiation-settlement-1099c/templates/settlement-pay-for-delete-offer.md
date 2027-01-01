@@ -1,6 +1,6 @@
 # Settlement and Pay-for-Delete Offer
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). Voluntary compromise proposal. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). Voluntary compromise proposal. Legal information, not legal advice.
 >
 > **When NOT to use:** When the debt is not yours, resulted from identity theft, was discharged in bankruptcy, or has not been validated; when the statute of limitations may have expired and you have not accepted the revival risk; or when making the payment would prevent you from meeting essential expenses. This offer does not pause a court deadline.
 >

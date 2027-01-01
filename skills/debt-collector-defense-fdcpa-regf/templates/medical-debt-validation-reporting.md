@@ -1,6 +1,6 @@
 # Medical Debt Validation and Reporting Dispute
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). 15 U.S.C. §§ 1692g, 1692e(8); 12 C.F.R. §§ 1006.34, 1006.38. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). 15 U.S.C. §§ 1692g, 1692e(8); 12 C.F.R. §§ 1006.34, 1006.38. Legal information, not legal advice.
 >
 > **When NOT to use:** When the sender is the original medical provider rather than a third-party collector (ask the provider directly for an itemized bill and financial assistance, or dispute a credit-report error with the bureau). Do not claim a reporting exclusion that does not apply to this account.
 >

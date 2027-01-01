@@ -1,6 +1,6 @@
 # Bankruptcy-Discharge Correction Request
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). 11 U.S.C. § 524; 15 U.S.C. §§ 1681c, 1681i, 1681s-2. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). 11 U.S.C. § 524; 15 U.S.C. §§ 1681c, 1681i, 1681s-2. Legal information, not legal advice.
 >
 > **When NOT to use:** When no discharge has been entered (the case is pending or was dismissed), or when the debt was not discharged, was reaffirmed, or arose after bankruptcy. The bankruptcy itself may still be reported for the period the FCRA allows. A lien on secured property may survive discharge; this letter concerns personal liability.
 >

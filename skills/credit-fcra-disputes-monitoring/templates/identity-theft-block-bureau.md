@@ -1,6 +1,6 @@
 # Identity-Theft Block Request to a Credit Bureau (FCRA § 605B)
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). 15 U.S.C. § 1681c-2. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). 15 U.S.C. § 1681c-2. Legal information, not legal advice.
 >
 > **When NOT to use:** For anything other than genuine identity theft. Do not use it for your own account, an account you authorized or co-signed, an account reported incorrectly, or a mixed credit file (use the FCRA § 611 dispute instead). A false identity-theft report can be a crime.
 >

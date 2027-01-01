@@ -1,6 +1,6 @@
 # Identity-Theft Notice to a Collector or Furnisher
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). 15 U.S.C. §§ 1681c-2, 1681g(e), 1681m(f), 1681s-2, 1692e(8). Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). 15 U.S.C. §§ 1681c-2, 1681g(e), 1681m(f), 1681s-2, 1692e(8). Legal information, not legal advice.
 >
 > **When NOT to use:** For anything other than genuine identity theft, including accounts you opened, authorized, or co-signed. A false identity-theft report can be a crime. If you received a court summons, meet the court's deadline; this letter does not replace an answer.
 >

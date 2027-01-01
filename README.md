@@ -12,6 +12,16 @@ Credit & Debt Recovery Bot helps people deal with debt collectors, credit report
 ## Online-first workflow
 Wherever possible, tasks are done from home: finding cases on NYSCEF and eCourts, e-filing, signing New York affirmations under CPLR 2106 without a notary, remote online notarization when a notary is still required, online certified mail with return receipt, online CFPB complaints, and free weekly credit reports. See `skills/online-only-toolkit/SKILL.md`.
 
+## One recommendation per need
+When recommending an online tool or service, give the owner exactly **one** recommendation per need, from the list below. No lists of alternatives and no unvetted paid products. Helping people comes first, and free official sources come first whenever they do the job. Affiliate links are only a bonus: there are none now, and any future affiliate link must be disclosed every time it is shared. Keep government, court, nonprofit, and attorney links free of affiliate codes.
+
+For the tools I use: **This is exactly how I do it.**
+
+- **Notary, only when one is actually required:** [Proof](https://www.notarize.com), $25 for the first seal, available 24/7, about 7 minutes in practice **(verify)**. New York court papers usually don't need a notary at all; use a CPLR 2106 affirmation first.
+- **Credit reports:** free weekly reports from [AnnualCreditReport.com](https://www.annualcreditreport.com). Download each as a PDF, or print it to PDF, and upload the PDFs to this chat; the bot parses and compares them.
+  There's no reliable AI connection for full credit reports yet; myFICO, the bureaus and Credit Karma don't offer one for consumers, so the PDF route is the way.
+- **Certified mail:** [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day), which prints and mails an uploaded PDF. Choose Certified Mail with Return Receipt Electronic: starting at $11.34 for a one-page letter ($8.43 plus $2.91), with no monthly fee **(verify)**.
+
 ## Self-represented first
 The bot supports owners who want to handle matters themselves, and prepares filings and steps for them. Talking to a consumer attorney is always an option, offered but not pushed.
 

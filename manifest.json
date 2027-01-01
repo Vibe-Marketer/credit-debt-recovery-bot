@@ -1,7 +1,7 @@
 {
   "name": "credit-debt-recovery-bot",
   "title": "Credit & Debt Recovery Bot",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "date": "2027-01-01",
   "raw_base_url": "https://raw.githubusercontent.com/Vibe-Marketer/credit-debt-recovery-bot/main",
   "skill_count": 9,
@@ -21,8 +21,8 @@
       "slug": "consumer-debt-lawsuit-defense-ga-ny",
       "path": "skills/consumer-debt-lawsuit-defense-ga-ny/SKILL.md",
       "description": "Use when served with a consumer debt summons or complaint in Georgia or New York, calculating Answer deadlines, identifying affirmative defenses (SOL, standing, chain of title, hearsay, NY CCFA pleading defects), drafting an Answer or discovery requests, evaluating arbitration clauses, or assessing FDCPA/FCRA counterclaims.",
-      "sha256": "6acec87cbb45ac23d0fb5a757db6a30b75bcc1a9a70ca541530b6991bec9b763",
-      "bytes": 7507
+      "sha256": "893348576e1104d0a88005f625da948516bc5d4871a86354383af5b2588b61da",
+      "bytes": 8038
     },
     {
       "slug": "consumer-debt-lawsuit-defense-ga-ny",
@@ -56,15 +56,15 @@
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/SKILL.md",
       "description": "Use when pulling credit or specialty bureau reports, parsing or diffing reports for errors, drafting FCRA 611/623 disputes or method-of-verification letters, tracking 30/45-day clocks, flagging reinsertions, filing CFPB/AG complaints, or documenting FCRA damages.",
-      "sha256": "65118ed0af7999a6f39e91c987040481b3f8997c28c0215e38795118700ca851",
-      "bytes": 10971
+      "sha256": "2adc5bfc1b7219f21ae8b510b2869692cacf8cb7579dad1afed943495df5b0ee",
+      "bytes": 11490
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/references/error-taxonomy-and-diffing.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "222c2d3e76d16bb043810c54c1fb5da622de617641576a0141c46fbb639a3c01",
-      "bytes": 3467
+      "sha256": "1ae273c09af3213c03b5de1aab2c82035ca53a816e6de2578f32d798d1c21caa",
+      "bytes": 3544
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
@@ -112,8 +112,8 @@
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/templates/bankruptcy-discharge-correction.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "2b723cf72ae1aabe1e02190a19b6f27be49535822f6436d1995fb9323125bf69",
-      "bytes": 3392
+      "sha256": "3c337180ea08e16de5d9b5479366bc23de9fb861d0e6a1257c03ec10a3d6f6d2",
+      "bytes": 3579
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
@@ -133,64 +133,64 @@
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/templates/fcra-611-dispute.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "0edc8fa4f3d6696443b05b77287425e0e325c988f64d005f54c867d09d84c78b",
-      "bytes": 1671
+      "sha256": "3f6c66363396fd1e064d4712528c07a1274d1167fdd2110a887007ad1ab6ce52",
+      "bytes": 1858
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/templates/fcra-623-furnisher-dispute.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "6bc54b89e7d2a557b89dc922f8d53e788321c00d02baae811eed01eb37967697",
-      "bytes": 1532
+      "sha256": "5a34ba621284ea554f4db1652eed2289cb49c868b1b30764466bb9c72126e76b",
+      "bytes": 1719
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/templates/frivolous-dispute-response.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "685415390172fdb4ba488878fc7ab8d2860f717747a1284304a2286f2f27905e",
-      "bytes": 3818
+      "sha256": "65b3a35912718f13bee6b080fe1f35994b9b5be1ba97ba813a737748de73e851",
+      "bytes": 4005
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/templates/identity-theft-block-bureau.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "a77b7118ec837ed510ee53be7eaf6cbda22acb8ab0a31e7825f4cd2136700064",
-      "bytes": 3079
+      "sha256": "79af4250da8b1f608cf8e385a6584643325c1f0315ff1e38142ff93b545b950a",
+      "bytes": 3266
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/templates/method-of-verification-request.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "16d19c4ff51f098ed2cd5045ed416f9be8eeaf7a95228a71354e97a3617fa8e9",
-      "bytes": 1502
+      "sha256": "b03fea6792d17eb876e2d2bae184da898f96ccfc646c1d37f3cc7609fbbbba2f",
+      "bytes": 1689
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/templates/reinsertion-notice-demand.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "f23dd71545816c3cb982bfe8899f8c2957bca8d39354dbb7a04b3b28f68dd145",
-      "bytes": 1661
+      "sha256": "cac2c515884a6d95e20dfde28f0549cea73fa1b6774c8a25ffd1f0e919f873e0",
+      "bytes": 1848
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/templates/security-freeze-fraud-alert.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "c713bddc0516a1c114639735fd4231698c25a0d9a0b4f733ddcb9504827e64cf",
-      "bytes": 2900
+      "sha256": "7ff0348e020fded674bc59d4dba2753569989b07f46ce5454b4e51561040f0b4",
+      "bytes": 3087
     },
     {
       "slug": "credit-fcra-disputes-monitoring",
       "path": "skills/credit-fcra-disputes-monitoring/templates/unauthorized-inquiry-personal-info-correction.md",
       "description": "Helper file for credit-fcra-disputes-monitoring",
-      "sha256": "bff9254ea3ff3931e19954d707cb4167b41a5e6b561e4c947c0b93668e056e03",
-      "bytes": 2903
+      "sha256": "2a55cb4e60b98716e19bc522bbe815614502eb657ecab9a7a1f30a6ef33e0071",
+      "bytes": 3090
     },
     {
       "slug": "debt-collector-defense-fdcpa-regf",
       "path": "skills/debt-collector-defense-fdcpa-regf/SKILL.md",
       "description": "Use when contacted by a third-party debt collector or debt buyer, reviewing a validation notice under Reg F 1006.34, drafting 30-day debt validation or cease-communication/writing-only letters, checking 7-in-7 call limits or time-barred debt rules, logging FDCPA/Reg F violations, or preparing an attorney referral.",
-      "sha256": "1edc545ab8ffa4a06ae352c9596594fedab6b07c2b44486d9d457459fbdc076f",
-      "bytes": 8335
+      "sha256": "622e4b56f064e57988da7c32a47a770cd0812020494794cd375e634531fada4e",
+      "bytes": 8866
     },
     {
       "slug": "debt-collector-defense-fdcpa-regf",
@@ -224,57 +224,57 @@
       "slug": "debt-collector-defense-fdcpa-regf",
       "path": "skills/debt-collector-defense-fdcpa-regf/templates/cease-communication-writing-only.md",
       "description": "Helper file for debt-collector-defense-fdcpa-regf",
-      "sha256": "4bae1672e16e76e26119d68066d39337670be727edb90a04f12dffb6186a89f7",
-      "bytes": 2311
+      "sha256": "600c4dc642abda3cab1badd9ae62801823329714826724e4377ae0cb2a8a9c1f",
+      "bytes": 2498
     },
     {
       "slug": "debt-collector-defense-fdcpa-regf",
       "path": "skills/debt-collector-defense-fdcpa-regf/templates/debt-validation-request.md",
       "description": "Helper file for debt-collector-defense-fdcpa-regf",
-      "sha256": "a72cc4d1d208e1e8551bda2abe2607fb0c37df7274bdd92d9dd274888054323c",
-      "bytes": 1875
+      "sha256": "28264f46db994c17f127689cef2a3822a20c6e3781452c040a954ad9a197626e",
+      "bytes": 2062
     },
     {
       "slug": "debt-collector-defense-fdcpa-regf",
       "path": "skills/debt-collector-defense-fdcpa-regf/templates/do-not-call-workplace.md",
       "description": "Helper file for debt-collector-defense-fdcpa-regf",
-      "sha256": "809f7cb75ea3f85579816483a9562792b59f484d173fda94e89134f2e79fae83",
-      "bytes": 1194
+      "sha256": "a14bcb3b26b80df749ad3ae883e36309307dc5d2a0c73c7e0ef92145856db2b2",
+      "bytes": 1381
     },
     {
       "slug": "debt-collector-defense-fdcpa-regf",
       "path": "skills/debt-collector-defense-fdcpa-regf/templates/identity-theft-collector-or-furnisher.md",
       "description": "Helper file for debt-collector-defense-fdcpa-regf",
-      "sha256": "f64b74bb1d3d5098feb4640431fff650a55a00adee5701b6a9bd134db7069559",
-      "bytes": 3422
+      "sha256": "3739a027e554c951b8d80458d067f9b797f2205210e85fefefe49fb355a4d183",
+      "bytes": 3609
     },
     {
       "slug": "debt-collector-defense-fdcpa-regf",
       "path": "skills/debt-collector-defense-fdcpa-regf/templates/medical-debt-validation-reporting.md",
       "description": "Helper file for debt-collector-defense-fdcpa-regf",
-      "sha256": "0d09227311d4287cc2ef597f33aa76ce93390cb7ada9e6d17dc205c904687092",
-      "bytes": 4370
+      "sha256": "0c6da666142deb7bdbf62323df9287d4aa30114bd5b48aa499659326506e5727",
+      "bytes": 4557
     },
     {
       "slug": "debt-collector-defense-fdcpa-regf",
       "path": "skills/debt-collector-defense-fdcpa-regf/templates/time-barred-debt-notice.md",
       "description": "Helper file for debt-collector-defense-fdcpa-regf",
-      "sha256": "3ebe95d5b82623bf96f91dffdeccc751ee53cc91ca735aec96e121bb5bc64735",
-      "bytes": 3287
+      "sha256": "970abb385d2953d0609672916a684cdbc2f79bdb6441a698e015a36fad1428f2",
+      "bytes": 3474
     },
     {
       "slug": "debt-defense-getting-started",
       "path": "skills/debt-defense-getting-started/SKILL.md",
       "description": "Use as the first conversation with a new owner of the Credit & Debt Recovery Bot: installs the full skill library if missing, then asks one question at a time (state, lawsuits/service/judgments, collectors contacting them, connecting Gmail/Messages for monitoring, online-only preference), then starts the most urgent item.",
-      "sha256": "5540c31238827a99da42c66722cafb2a613078f2ac78610714019ee9d660528f",
-      "bytes": 5815
+      "sha256": "824272c96c974c419a724fc5e21c2d36e473e086a3b1f883d836f31e2b999768",
+      "bytes": 6209
     },
     {
       "slug": "debt-negotiation-settlement-1099c",
       "path": "skills/debt-negotiation-settlement-1099c/SKILL.md",
       "description": "Use when evaluating or negotiating a debt settlement, checking pay-for-delete realities, reviewing a written settlement agreement before paying, handling medical debt, or preparing for Form 1099-C cancellation-of-debt taxes and IRS Form 982 insolvency exclusion.",
-      "sha256": "92538b8df5ae6465ad5c489d6814d9eb1fd2e02a70f65fe2d4e55991dd3a0b64",
-      "bytes": 7871
+      "sha256": "b5ffdb83e66c3b21dce10b1a559e2cb15e729f4f48d3c7b783bac22fed247116",
+      "bytes": 8402
     },
     {
       "slug": "debt-negotiation-settlement-1099c",
@@ -308,36 +308,36 @@
       "slug": "debt-negotiation-settlement-1099c",
       "path": "skills/debt-negotiation-settlement-1099c/templates/goodwill-request.md",
       "description": "Helper file for debt-negotiation-settlement-1099c",
-      "sha256": "d2e9d99395a01fcd1d406d22f4f1aafed1e06546238d0c9a8517f2363d763932",
-      "bytes": 2246
+      "sha256": "f066988c36c601fcccea04ca2a719b1756fade8370aa01422d719477abc5191b",
+      "bytes": 2433
     },
     {
       "slug": "debt-negotiation-settlement-1099c",
       "path": "skills/debt-negotiation-settlement-1099c/templates/hardship-loss-mitigation-request.md",
       "description": "Helper file for debt-negotiation-settlement-1099c",
-      "sha256": "dc8b807aad50d8b21b104f0136270366156369c8445365345ce4e0b1ca084d6d",
-      "bytes": 3596
+      "sha256": "24730038d4ec159cb6177b980739401e47c8832facf1d4ae7413d87a3df058f4",
+      "bytes": 3783
     },
     {
       "slug": "debt-negotiation-settlement-1099c",
       "path": "skills/debt-negotiation-settlement-1099c/templates/settlement-pay-for-delete-offer.md",
       "description": "Helper file for debt-negotiation-settlement-1099c",
-      "sha256": "c05b5c033e3d791ec155c88ff798cd791375b2dcbf5e4879a10292b72b0a1d1d",
-      "bytes": 4207
+      "sha256": "2038a961cb09bbb9d5b925200c332efc8adb00f33268dc5df0040cde6ee4921a",
+      "bytes": 4394
     },
     {
       "slug": "debt-negotiation-settlement-1099c",
       "path": "skills/debt-negotiation-settlement-1099c/templates/settlement-release.md",
       "description": "Helper file for debt-negotiation-settlement-1099c",
-      "sha256": "27c9f4bd86f2c13d8a847a013d21feafdf1743f059edd421566ae6a40c374d64",
-      "bytes": 4030
+      "sha256": "515a05572c0808148a1408eccc6a68813425d3fd33a1b87172516309736e2441",
+      "bytes": 4217
     },
     {
       "slug": "judgments-vacatur-exemptions-ga-ny",
       "path": "skills/judgments-vacatur-exemptions-ga-ny/SKILL.md",
       "description": "Use when checking for existing court judgments, vacating a default judgment in Georgia or New York, stopping or traversing a bank levy or wage garnishment, asserting NY EIPA / GA / federal benefit exemptions, checking judgment dormancy or renewal, obtaining a Satisfaction of Judgment, or assessing bankruptcy referral.",
-      "sha256": "6367fe1149727099079a0044144517ec6cf590f12611b1e2c7ad2b49ee3f489e",
-      "bytes": 8726
+      "sha256": "f299878f4dad8eb360caf7d2253564ea892bddeeeda616010204799c35230142",
+      "bytes": 9257
     },
     {
       "slug": "judgments-vacatur-exemptions-ga-ny",
@@ -378,8 +378,8 @@
       "slug": "ny-judgment-defense-online-playbook",
       "path": "skills/ny-judgment-defense-online-playbook/SKILL.md",
       "description": "Use when a New York consumer has been sued or has a default judgment on a consumer-credit or debt-buyer case and wants to handle it self-represented and online: finding cases on NYSCEF and eCourts, vacating a default by Order to Show Cause under CPLR 317 / 5015(a)(1), checking CPLR 3016(j) pleading and CPLR 3215(j) / 22 NYCRR 202.27-a default-proof requirements, dismissing an abandoned case under CPLR 3215(c), using a CPLR 2106 affirmation instead of a notary, registering for NYSCEF as an unrepresented litigant, and understanding exemptions and judgment liens.",
-      "sha256": "b0e7391fa107f714a306ca7b70e72562f03adc44de2dd4edb9c82a0c97430d07",
-      "bytes": 19696
+      "sha256": "d70a472c35d233dec7ef04debd73c1a2c802de0399c8e0e842551b0de4d3c1aa",
+      "bytes": 19851
     },
     {
       "slug": "ny-judgment-defense-online-playbook",
@@ -434,15 +434,15 @@
       "slug": "online-only-toolkit",
       "path": "skills/online-only-toolkit/SKILL.md",
       "description": "Use when the owner wants to handle credit, debt, or court tasks from home: signing sworn statements without a notary (NY CPLR 2106, federal 28 U.S.C. 1746, Georgia limits), remote online notarization, online certified mail with return receipt, e-filing and email submission, CFPB complaints online, free credit reports at AnnualCreditReport.com, and choosing online vs mailed bureau disputes.",
-      "sha256": "376072d6db9918258704cb19fc8ab6af9b462ee6a123fb713cd77aea080b274e",
-      "bytes": 11693
+      "sha256": "86dd055181a930593df4e3e4482e47bcc5055d94c7d16f9cb35344ebaf9ec76e",
+      "bytes": 12911
     },
     {
       "slug": "phone-text-tcpa-playbook",
       "path": "skills/phone-text-tcpa-playbook/SKILL.md",
       "description": "Use when handling live debt-collector phone calls, voicemails, SMS, iMessages, or emails; drafting safe never-admit scripts or auto-replies; checking GA/NY call recording laws; revoking TCPA consent or logging DNC/robocall/Reg F violations.",
-      "sha256": "ca338e5a25834d3f7ddcfb523ef20f7765afff3d7eed8353b7cb2b8f5f21620b",
-      "bytes": 6418
+      "sha256": "14989fe1a689507b80c403371917e3aeb62de8cec6414f357ca0a9f4d6f2206d",
+      "bytes": 6949
     },
     {
       "slug": "phone-text-tcpa-playbook",

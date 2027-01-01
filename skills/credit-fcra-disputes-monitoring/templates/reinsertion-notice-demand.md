@@ -1,6 +1,6 @@
 # Reinsertion Notice Demand (FCRA § 611(a)(5)(B))
 
-> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (online options: `online-only-toolkit`) and keep copies. 15 U.S.C. § 1681i(a)(5)(B). A deleted item may be reinserted only if the furnisher certifies it is complete and accurate and the bureau notifies the consumer in writing within 5 business days. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`) and keep copies. 15 U.S.C. § 1681i(a)(5)(B). A deleted item may be reinserted only if the furnisher certifies it is complete and accurate and the bureau notifies the consumer in writing within 5 business days. Legal information, not legal advice.
 
 {{SENDER_NAME}}
 {{SENDER_ADDRESS}}

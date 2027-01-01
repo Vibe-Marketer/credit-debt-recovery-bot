@@ -56,3 +56,6 @@ Before drafting any of these, check the notes at the top of the template, includ
 - `references/violation-log-schema.md` — Structured FDCPA/Reg F violation log and attorney handoff packet.
 - `references/licenses/` — Original MIT licenses (`claude-legal`, `errata`).
 - `templates/` — Fill-in letter templates with `{{PLACEHOLDERS}}`: `debt-validation-request.md`, `cease-communication-writing-only.md`, `do-not-call-workplace.md`.
+
+## Online tools
+Give the owner exactly one recommendation per need, with no lists of alternatives or unvetted paid products. Follow `online-only-toolkit` under "One recommendation per need." For certified mail, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) with Return Receipt Electronic. If a notary is actually required, use [Proof](https://www.notarize.com); New York court papers usually don't need a notary, so use a CPLR 2106 affirmation first.

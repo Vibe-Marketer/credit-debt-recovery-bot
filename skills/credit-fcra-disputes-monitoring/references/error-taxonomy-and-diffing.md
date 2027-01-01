@@ -4,7 +4,7 @@
 
 ## 1. Snapshot & Diff Workflow (Weekly or Monthly Pulls)
 For each pull from AnnualCreditReport.com (Equifax, Experian, TransUnion):
-1. Save raw PDF/HTML with naming convention: `YYYY-MM-DD_<bureau>.pdf` (e.g., `2026-12-31_equifax.pdf`).
+1. Parse the PDF uploaded by the owner (downloaded as PDF or printed to PDF) and save the raw PDF with naming convention: `YYYY-MM-DD_<bureau>.pdf` (e.g., `2026-12-31_equifax.pdf`).
 2. Extract structured tradelines: `creditor_name`, `account_number_masked`, `account_type`, `status`, `open_date`, `dofd`, `date_last_payment`, `balance`, `past_due`, `credit_limit_or_high_balance`, `remarks`, `collector_original_creditor`.
 3. Diff against prior snapshot to immediately catch:
    - **New collection or charge-off** (triggers FDCPA 30-day validation check if collector hasn't sent Reg F notice).

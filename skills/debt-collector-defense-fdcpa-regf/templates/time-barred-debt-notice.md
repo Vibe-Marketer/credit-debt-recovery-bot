@@ -1,6 +1,6 @@
 # Time-Barred Debt Notice
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). 12 C.F.R. § 1006.26; 15 U.S.C. §§ 1692c(c), 1681c, 1681s-2(a)(5). Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). 12 C.F.R. § 1006.26; 15 U.S.C. §§ 1692c(c), 1681c, 1681s-2(a)(5). Legal information, not legal advice.
 >
 > **When NOT to use:** When you have not confirmed which state's limitations period applies and that it has expired, considering tolling and later payments or acknowledgments. Do not invoke the FDCPA in a letter to an original creditor collecting in its own name as though the FDCPA automatically applied. If you have already been sued, raise the limitations defense in court; this letter is not enough.
 >

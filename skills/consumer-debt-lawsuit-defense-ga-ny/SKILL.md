@@ -51,3 +51,6 @@ See `references/ga-ny-answer-and-defenses.md` for full checklists:
 - `references/answer-and-motion-templates.md` — Reusable Answer & Motion templates (adapted from `SuffolkLITLab/docassemble-ConsumerDebt` and `claude-legal`, MIT).
 - `references/licenses/` — Original MIT licenses (`claude-legal`, `SuffolkLITLab/docassemble-ConsumerDebt`).
 - Related skill: `ny-judgment-defense-online-playbook` — If a New York default judgment has already been entered, or a case was abandoned.
+
+## Online tools
+Give the owner exactly one recommendation per need, with no lists of alternatives or unvetted paid products. Follow `online-only-toolkit` under "One recommendation per need." For certified mail, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) with Return Receipt Electronic. If a notary is actually required, use [Proof](https://www.notarize.com); New York court papers usually don't need a notary, so use a CPLR 2106 affirmation first.

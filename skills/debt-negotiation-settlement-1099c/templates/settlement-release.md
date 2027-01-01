@@ -1,6 +1,6 @@
 # Proposed Settlement Release
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). Proposed contract; enforceability depends on state law. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). Proposed contract; enforceability depends on state law. Legal information, not legal advice.
 >
 > **When NOT to use:** Do not sign before checking every term, and do not use it to settle a debt that is not yours. If a court requires its own form for dismissal or satisfaction, that form is still needed. Do not release your own legal claims without understanding what you give up.
 >

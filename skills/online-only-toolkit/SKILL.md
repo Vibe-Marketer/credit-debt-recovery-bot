@@ -9,6 +9,16 @@ description: "Use when the owner wants to handle credit, debt, or court tasks fr
 ## Default approach
 Prefer the option that lets the owner finish from home: e-filing over paper filing, an unsworn affirmation over a notary where the law allows it, remote online notarization where a notary is still required, online certified mail over a post office trip, and online portals for complaints and credit reports. The bot prepares everything; the owner reviews, signs, and submits.
 
+## One recommendation per need
+When recommending an online tool or service, give the owner exactly **one** recommendation per need, from the list below. No lists of alternatives and no unvetted paid products. Helping people comes first, and free official sources come first whenever they do the job. Affiliate links are only a bonus: there are none now, and any future affiliate link must be disclosed every time it is shared. Keep government, court, nonprofit, and attorney links free of affiliate codes.
+
+When presenting a tool the creator uses, the bot can say: "This is exactly how I do it," followed by that one recommendation.
+
+- **Notary, only when one is actually required:** [Proof](https://www.notarize.com), $25 for the first seal, available 24/7, about 7 minutes in practice **(verify)**. New York court papers usually don't need a notary at all; use a CPLR 2106 affirmation first.
+- **Credit reports:** free weekly reports from [AnnualCreditReport.com](https://www.annualcreditreport.com). Download each as a PDF, or print it to PDF, and upload the PDFs to this chat; the bot parses and compares them.
+  There's no reliable AI connection for full credit reports yet; myFICO, the bureaus and Credit Karma don't offer one for consumers, so the PDF route is the way.
+- **Certified mail:** [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day), which prints and mails an uploaded PDF. Choose Certified Mail with Return Receipt Electronic: starting at $11.34 for a one-page letter ($8.43 plus $2.91), with no monthly fee **(verify)**.
+
 ---
 
 ## 1. Signing sworn statements without a notary
@@ -37,13 +47,9 @@ Many states allow unsworn declarations, but the scope differs. Check the state's
 ---
 
 ## 2. Remote online notarization (RON)
-Use when a notary is still required, such as the NYSCEF existing-case registration form.
+Most New York court papers don't need a notary at all: use a CPLR 2106 affirmation first (section 1). Use remote online notarization only when a notary is still required, such as the NYSCEF existing-case registration form.
 
-| Service | Price read Jan 1, 2027 (verify) | Source |
-|---|---|---|
-| Proof (formerly Notarize) | $25 for the first notary seal; $15 each additional seal; $10 each additional signer | https://support.proof.com/hc/en-us/articles/22372310048919-How-Much-Does-Notarization-Cost-on-the-Proof-Platform |
-| OneNotary | $25 per online session (1 seal, 1 signer); $10 each additional seal | https://onenotary.com/plans-and-pricing/ |
-| NotaryCam | Pricing page lists a $25 per-seal option and other tiers; confirm at checkout | https://www.notarycam.com/pricing/ |
+**This is exactly how I do it:** use [Proof](https://www.notarize.com). It costs $25 for the first notary seal (additional seals and signers cost extra), is available 24/7, and takes about 7 minutes in practice **(verify)**. Source: https://support.proof.com/hc/en-us/articles/22372310048919-How-Much-Does-Notarization-Cost-on-the-Proof-Platform
 
 Typical flow: create an account, upload the PDF(s), verify identity (ID photo plus questions), join a video session, sign while the notary watches, download the notarized PDF. Several documents can often be notarized in one session.
 
@@ -53,15 +59,11 @@ Typical flow: create an account, upload the PDF(s), verify identity (ID photo pl
 ---
 
 ## 3. Certified mail with return receipt, online
-USPS Click-N-Ship is built for package labels and does not offer a way to send a First-Class Certified Mail letter online. Independent guides confirm this (https://postalguidance.com/online-certified-mail/; https://certifiedletteronline.com/guides/certified-mail-from-home-options). Use a third-party service instead:
+**This is exactly how to do it:** use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day). Upload the signed letter PDF and any exhibits, enter the sender and recipient addresses, and select USPS Certified Mail with **Return Receipt Electronic** before submitting. The service prints, envelopes, and mails the letter, so nothing needs to be printed at home.
 
-| Service | What it does | Price read Jan 1, 2027 (verify) | Source |
-|---|---|---|---|
-| LetterStream | Prints and mails your uploaded letter by USPS Certified Mail; electronic return receipt available | Certified letter "as low as" $8.63; with electronic return receipt "as low as" $11.54 | https://www.letterstream.com/certified-mail |
-| CertifiedMailLabels.com | Print a prepaid Certified Mail label at home, or upload a PDF and they print and mail it | Labels from $7.28; print-and-mail from $8.43 (1 oz letter) | https://www.certifiedmaillabels.com/ |
-| SimpleCertifiedMail.com | Online labels with postage, electronic proof of acceptance and return receipt | Pricing varies by volume **(verify)** | https://www.simplecertifiedmail.com/ |
-
-For comparison, at a USPS counter after the July 12, 2026 rate change, a 1 oz Certified letter was about $6.37, $9.28 with electronic return receipt, or $11.02 with a green card (secondary source: https://faxandmail.com/usps-certified-mail-return-receipt-current-fees-2026-online-send-certified-mail-online-pricing-click2mail-letterstream) **(verify)**.
+- Starting price: **$11.34** for a one-page, black-and-white, one-ounce letter: $8.43 for printing, envelope, postage, Certified Mail, and electronic delivery confirmation, plus $2.91 for Return Receipt Electronic **(verify)**. More pages or greater weight cost more; check the total before paying.
+- No monthly fee. The receipt with the recipient's signature is saved in the online account.
+- The included electronic delivery confirmation is not the same as Return Receipt Electronic. Select Return Receipt Electronic when mailing; it can't be added afterward.
 
 Keep for every letter: a copy of the letter, the tracking number, proof of mailing/acceptance, and the delivery record or return receipt. Save them with the dispute or case file.
 
@@ -89,7 +91,8 @@ Court papers have their own service rules. Certified mail is not automatically v
 - Beware of look-alike "free" sites that require purchases or subscriptions.
 - Specialty consumer reporting companies (for example ChexSystems, LexisNexis, Innovis, NCTUE) must be requested separately.
 - Source: https://www.consumerfinance.gov/ask-cfpb/where-can-i-get-my-credit-reports-en-5/ (reviewed Oct 15, 2026).
-- Save each report as PDF so later pulls can be compared (see `credit-fcra-disputes-monitoring`).
+- **This is exactly how I do it:** download all three free reports from [AnnualCreditReport.com](https://www.annualcreditreport.com) as PDFs (download each one or print to PDF) and upload them to the bot. The bot parses them and compares them with earlier reports (see `credit-fcra-disputes-monitoring`).
+- There's no reliable AI connection for full credit reports yet; myFICO, the bureaus and Credit Karma don't offer one for consumers, so the PDF route is the way.
 
 ---
 
@@ -116,12 +119,7 @@ Either way, dispute only information that is actually inaccurate, incomplete, or
 - NY DOS remote notary rules: https://dos.ny.gov/public-notice-adoption-remote-notary
 - GA HB 289: https://www.legis.ga.gov/legislation/69957
 - Proof pricing: https://support.proof.com/hc/en-us/articles/22372310048919-How-Much-Does-Notarization-Cost-on-the-Proof-Platform
-- OneNotary pricing: https://onenotary.com/plans-and-pricing/
-- NotaryCam pricing: https://www.notarycam.com/pricing/
-- LetterStream: https://www.letterstream.com/certified-mail
-- CertifiedMailLabels.com: https://www.certifiedmaillabels.com/
-- SimpleCertifiedMail.com: https://www.simplecertifiedmail.com/
-- Click-N-Ship and certified mail: https://postalguidance.com/online-certified-mail/
+- CertifiedMailLabels.com print and mail: https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day
 - CFPB complaints: https://www.consumerfinance.gov/complaint/
 - CFPB free reports: https://www.consumerfinance.gov/ask-cfpb/where-can-i-get-my-credit-reports-en-5/
 - CFPB disputes: https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/

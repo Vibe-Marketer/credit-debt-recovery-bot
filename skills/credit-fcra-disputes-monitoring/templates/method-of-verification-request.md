@@ -1,6 +1,6 @@
 # Method of Verification Request (FCRA § 611(a)(7))
 
-> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (online options: `online-only-toolkit`) and keep copies. 15 U.S.C. § 1681i(a)(6)(B)(iii) and (a)(7). The bureau must respond within 15 days after receiving the request. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`) and keep copies. 15 U.S.C. § 1681i(a)(6)(B)(iii) and (a)(7). The bureau must respond within 15 days after receiving the request. Legal information, not legal advice.
 
 {{SENDER_NAME}}
 {{SENDER_ADDRESS}}

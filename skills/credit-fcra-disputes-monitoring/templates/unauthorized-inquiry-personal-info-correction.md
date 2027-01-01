@@ -1,6 +1,6 @@
 # Unauthorized Inquiry or Personal Information Correction
 
-> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (online options: `online-only-toolkit`). 15 U.S.C. §§ 1681b, 1681g, 1681i. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. Delete these notes and every bracketed instruction, and keep only the optional sections that apply. **State only true facts.** Review before sending; nothing is sent without the owner's approval. Send copies, never originals, and keep a complete copy for your records (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`). 15 U.S.C. §§ 1681b, 1681g, 1681i. Legal information, not legal advice.
 >
 > **When NOT to use:** For an inquiry you authorized, such as when you applied for credit, or one for which the company had another permissible purpose. Do not call your own former addresses, names, or employers fraudulent. If the inquiry resulted from genuine identity theft, use the identity-theft block request.
 >

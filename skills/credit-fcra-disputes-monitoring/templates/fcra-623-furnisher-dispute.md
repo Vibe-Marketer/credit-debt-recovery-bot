@@ -1,6 +1,6 @@
 # Direct Dispute to Furnisher (FCRA § 623(a)(8))
 
-> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (online options: `online-only-toolkit`) and keep copies. 15 U.S.C. § 1681s-2(a)(8); 12 C.F.R. § 1022.43. A direct dispute to a furnisher does not replace a dispute with the bureau; private claims for a furnisher's investigation duties generally require a bureau dispute first. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`) and keep copies. 15 U.S.C. § 1681s-2(a)(8); 12 C.F.R. § 1022.43. A direct dispute to a furnisher does not replace a dispute with the bureau; private claims for a furnisher's investigation duties generally require a bureau dispute first. Legal information, not legal advice.
 
 {{SENDER_NAME}}
 {{SENDER_ADDRESS}}

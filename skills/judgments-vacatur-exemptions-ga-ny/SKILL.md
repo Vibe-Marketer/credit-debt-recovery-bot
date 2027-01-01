@@ -56,3 +56,6 @@ If multiple judgments, active garnishments, or unmanageable total debt overwhelm
 - `references/licenses/` — Original MIT licenses (`claude-legal`, `IllinoisLegalAidOnline/docassemble-VacateDefaultJudgment`, `SuffolkLITLab/docassemble-ConsumerDebt`).
 - Related skill: `ny-judgment-defense-online-playbook` — New York self-represented, online-first motions to vacate (CPLR 317 / 5015(a)(1)) and to dismiss abandoned cases (CPLR 3215(c)), with templates.
 - Related skill: `online-only-toolkit` — Signing without a notary, remote online notarization, online certified mail, e-filing.
+
+## Online tools
+Give the owner exactly one recommendation per need, with no lists of alternatives or unvetted paid products. Follow `online-only-toolkit` under "One recommendation per need." For certified mail, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) with Return Receipt Electronic. If a notary is actually required, use [Proof](https://www.notarize.com); New York court papers usually don't need a notary, so use a CPLR 2106 affirmation first.

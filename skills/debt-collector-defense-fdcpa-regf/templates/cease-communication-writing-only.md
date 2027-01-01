@@ -1,6 +1,6 @@
 # Cease Communication / Writing-Only Letter
 
-> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (online options: `online-only-toolkit`) and keep copies. Choose ONE version below. A full cease request (Version B) can lead a collector to sue on a debt still within the statute of limitations; a writing-only request (Version A) is usually the safer choice. Legal information, not legal advice.
+> Template. Replace every `{{PLACEHOLDER}}`. This letter does not acknowledge any debt or promise payment. Review before sending; nothing is sent without the owner's approval. Send by certified mail with return receipt (to mail online, use [CertifiedMailLabels.com](https://www.certifiedmaillabels.com/usps-certified-mail-online-we-print-and-mail-the-same-day) and select Certified Mail with Return Receipt Electronic; see `online-only-toolkit`) and keep copies. Choose ONE version below. A full cease request (Version B) can lead a collector to sue on a debt still within the statute of limitations; a writing-only request (Version A) is usually the safer choice. Legal information, not legal advice.
 
 ## Version A: Writing only (limit communications)
 
